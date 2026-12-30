@@ -1,0 +1,38 @@
+# Data Source Note – HarvestIQ
+
+## 1. Source
+
+- Source name: AGMARKNET – Government of India
+- Source URL: https://enam.gov.in/dashboard/agmarknet
+- Data type: Daily APMC market prices
+- Price used for comparison: Modal price
+
+## 2. Download date
+
+- Download date: [Enter the actual date you downloaded the file]
+- Original downloaded filename: [Enter filename]
+- File format: CSV / Excel
+
+## 3. Markets and commodity
+
+- State: Gujarat
+- Commodity: Kapas (Raw Cotton)
+- Markets:
+  - Gondal APMC
+  - Rajkot APMC
+- Gondal yard purchases: Gondal APMC benchmark
+- Gate purchases: Rajkot APMC benchmark
+
+## 4. Missing days
+
+- Gondal APMC: [List missing dates after checking the downloaded data, or write None found after verification.]
+- Rajkot APMC: [List missing dates after checking the downloaded data, or write None found after verification.]
+
+## 5. Checksum verification
+
+- Algorithm: SHA-256
+- Original file checksum: [Enter hash]
+- Checksum after cleaning: [Enter hash]
+- Verification result: [Match / Mismatch]
+
+Note: The original public data file is preserved unchanged. Cleaning is performed on a separate working copy. No manual edits are made to the original public data.
